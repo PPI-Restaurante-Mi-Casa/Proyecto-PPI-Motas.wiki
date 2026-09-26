@@ -3,7 +3,6 @@
 Sigue estos pasos para desplegar el entorno de desarrollo en tu máquina local.
 
 ## 1. Clonar el repositorio
-\bash
 git clone https://github.com/PPI-Restaurante-Mi-Casa/Proyecto-PPI-Motas.git
 cd Proyecto-PPI-Motas
 
