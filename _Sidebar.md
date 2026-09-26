@@ -1,4 +1,4 @@
-### 🐾 Menú del Proyecto
+### Menú del Proyecto
 
 Bienvenido a la Wiki oficial de **Motas**. Navega por las secciones técnicas del sistema:
 
