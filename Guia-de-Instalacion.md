@@ -1,4 +1,4 @@
-# ⚙️ Guía de Instalación y Ejecución Local
+# Guía de Instalación y Ejecución Local
 
 Sigue estos pasos para desplegar el entorno de desarrollo en tu máquina local.
 
