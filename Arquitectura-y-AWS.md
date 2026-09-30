@@ -1,4 +1,4 @@
-# ☁️ Arquitectura del Sistema e Integración Cloud (AWS)
+# Arquitectura del Sistema e Integración Cloud (AWS)
 
 El proyecto Motas está construido con una arquitectura monolítica modular en Django, diseñada para una futura migración a la nube utilizando **Amazon Web Services (AWS)**. 
 
